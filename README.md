@@ -1,6 +1,6 @@
 # Hi, I'm Valentín 👋
 
-Electronic Engineering student and software developer passionate about agentic AI and open-source software.
+Electronic Engineering student and software developer. Love all things agentic and OSS!
 
 ### Contact:
 * **Email:** valentinfelizia@gmail.com
